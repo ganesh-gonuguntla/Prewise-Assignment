@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+artifacts/*.db*
+artifacts/*.txt
+artifacts/evaluation/*.db*
+artifacts/evaluation/evaluation_report.md
