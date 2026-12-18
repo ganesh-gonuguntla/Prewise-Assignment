@@ -10,8 +10,8 @@ Important execution note: this repository is fully runnable without secrets. The
 
 | Prompt/provider variant | Score accuracy | Hot recall | Field extraction | Routing correctness | Duplicate correctness | Mean latency ms | Cost/lead |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| v1 | 96.9% | 87.5% | 96.1% | 96.9% | 100.0% | 17.4 | $0.000000 |
-| v2 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 15.9 | $0.000000 |
+| v1 | 96.9% | 87.5% | 96.1% | 96.9% | 100.0% | 19.6 | $0.000000 |
+| v2 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 14.2 | $0.000000 |
 
 **Selected variant:** `v2`. It is selected because hot-lead recall is the most important business metric, followed by overall accuracy and extraction completeness. The v2 prompt/extraction policy adds multilingual/noisy-text normalisation and stronger injection instructions.
 
@@ -40,7 +40,7 @@ Hot recall is **100.0%**. Hot recall is protected by treating budget, authority,
 - Routing correctness: **100.0%**
 - Field-extraction accuracy: **100.0%** across 76 labelled field checks
 - Duplicate/replay correctness: **100.0%**
-- Mean latency: **15.9 ms**; p95 **21.1 ms**
+- Mean latency: **14.2 ms**; p95 **22.3 ms**
 - Cost per lead in offline replay: **$0.000000**. Hosted-model cost is estimated from token usage when the OpenAI provider is enabled.
 
 ## Failure analysis

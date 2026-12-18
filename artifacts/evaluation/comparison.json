@@ -50,8 +50,8 @@
           "case_id": "dup002",
           "type": "cross_channel_duplicate",
           "correct": true,
-          "expected_lead": "234bb990-d21c-47d2-8421-f2bce8623bd7",
-          "actual_lead": "234bb990-d21c-47d2-8421-f2bce8623bd7"
+          "expected_lead": "297c8a27-bfd9-4aba-a5ac-282e27c14073",
+          "actual_lead": "297c8a27-bfd9-4aba-a5ac-282e27c14073"
         },
         {
           "case_id": "rep001",
@@ -69,9 +69,9 @@
         }
       ],
       "latency_ms": {
-        "mean": 17.38356285703568,
-        "p95": 26.987920003011823,
-        "max": 33.76479999860749
+        "mean": 19.621891429414973,
+        "p95": 30.517440002586227,
+        "max": 32.8220000010333
       },
       "cost_per_lead_usd": 0.0,
       "total_cost_usd": 0.0,
@@ -132,8 +132,8 @@
           "case_id": "dup002",
           "type": "cross_channel_duplicate",
           "correct": true,
-          "expected_lead": "b97ee5e8-50e9-4ccf-b526-012a3ade8e6e",
-          "actual_lead": "b97ee5e8-50e9-4ccf-b526-012a3ade8e6e"
+          "expected_lead": "8aa3ac7d-c38e-4d5e-916f-0488cf334144",
+          "actual_lead": "8aa3ac7d-c38e-4d5e-916f-0488cf334144"
         },
         {
           "case_id": "rep001",
@@ -151,9 +151,9 @@
         }
       ],
       "latency_ms": {
-        "mean": 15.940582858040996,
-        "p95": 21.117160000721924,
-        "max": 21.93740000075195
+        "mean": 14.24703142900918,
+        "p95": 22.27242000080878,
+        "max": 28.470900004322175
       },
       "cost_per_lead_usd": 0.0,
       "total_cost_usd": 0.0,
