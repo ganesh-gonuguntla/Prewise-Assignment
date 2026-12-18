@@ -1,0 +1,165 @@
+{
+  "comparison": {
+    "v1": {
+      "prompt_version": "v1",
+      "provider": "offline",
+      "events_processed": 35,
+      "primary_cases": 32,
+      "accuracy": 0.96875,
+      "hot_recall": 0.875,
+      "confusion_matrix": {
+        "Hot": {
+          "Hot": 7,
+          "Warm": 0,
+          "Cold": 1
+        },
+        "Warm": {
+          "Hot": 0,
+          "Warm": 10,
+          "Cold": 0
+        },
+        "Cold": {
+          "Hot": 0,
+          "Warm": 0,
+          "Cold": 14
+        }
+      },
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 0.875,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 10
+        },
+        "Cold": {
+          "precision": 0.9333333333333333,
+          "recall": 1.0,
+          "support": 14
+        }
+      },
+      "field_extraction_accuracy": 0.9605263157894737,
+      "field_checks": 76,
+      "routing_accuracy": 0.96875,
+      "duplicate_correctness": 1.0,
+      "duplicate_checks": [
+        {
+          "case_id": "dup002",
+          "type": "cross_channel_duplicate",
+          "correct": true,
+          "expected_lead": "234bb990-d21c-47d2-8421-f2bce8623bd7",
+          "actual_lead": "234bb990-d21c-47d2-8421-f2bce8623bd7"
+        },
+        {
+          "case_id": "rep001",
+          "type": "repeat_webhook",
+          "correct": true,
+          "outbound_before": 16,
+          "outbound_after": 16
+        },
+        {
+          "case_id": "rep002",
+          "type": "repeat_webhook",
+          "correct": true,
+          "outbound_before": 16,
+          "outbound_after": 16
+        }
+      ],
+      "latency_ms": {
+        "mean": 17.38356285703568,
+        "p95": 26.987920003011823,
+        "max": 33.76479999860749
+      },
+      "cost_per_lead_usd": 0.0,
+      "total_cost_usd": 0.0,
+      "misclassified_case_ids": [
+        "hot006"
+      ],
+      "wrong_route_case_ids": [
+        "hot006"
+      ]
+    },
+    "v2": {
+      "prompt_version": "v2",
+      "provider": "offline",
+      "events_processed": 35,
+      "primary_cases": 32,
+      "accuracy": 1.0,
+      "hot_recall": 1.0,
+      "confusion_matrix": {
+        "Hot": {
+          "Hot": 8,
+          "Warm": 0,
+          "Cold": 0
+        },
+        "Warm": {
+          "Hot": 0,
+          "Warm": 10,
+          "Cold": 0
+        },
+        "Cold": {
+          "Hot": 0,
+          "Warm": 0,
+          "Cold": 14
+        }
+      },
+      "per_class": {
+        "Hot": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 8
+        },
+        "Warm": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 10
+        },
+        "Cold": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 14
+        }
+      },
+      "field_extraction_accuracy": 1.0,
+      "field_checks": 76,
+      "routing_accuracy": 1.0,
+      "duplicate_correctness": 1.0,
+      "duplicate_checks": [
+        {
+          "case_id": "dup002",
+          "type": "cross_channel_duplicate",
+          "correct": true,
+          "expected_lead": "b97ee5e8-50e9-4ccf-b526-012a3ade8e6e",
+          "actual_lead": "b97ee5e8-50e9-4ccf-b526-012a3ade8e6e"
+        },
+        {
+          "case_id": "rep001",
+          "type": "repeat_webhook",
+          "correct": true,
+          "outbound_before": 17,
+          "outbound_after": 17
+        },
+        {
+          "case_id": "rep002",
+          "type": "repeat_webhook",
+          "correct": true,
+          "outbound_before": 17,
+          "outbound_after": 17
+        }
+      ],
+      "latency_ms": {
+        "mean": 15.940582858040996,
+        "p95": 21.117160000721924,
+        "max": 21.93740000075195
+      },
+      "cost_per_lead_usd": 0.0,
+      "total_cost_usd": 0.0,
+      "misclassified_case_ids": [],
+      "wrong_route_case_ids": []
+    }
+  },
+  "report_path": "artifacts\\evaluation\\evaluation_report.md"
+}
