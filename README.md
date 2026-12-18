@@ -98,6 +98,26 @@ PYTHONPATH=src pytest -q
 
 The tests cover hot end-to-end routing, prompt-injection handover, cross-channel dedupe, webhook idempotency, opt-out suppression, invalid status transitions, malformed-output retry and fallback after simulated LLM timeout.
 
+## Windows command note
+
+The examples use Git Bash syntax (`PYTHONPATH=src ...`). In PowerShell, set the variable for the current session instead:
+
+```powershell
+$env:PYTHONPATH="src"
+python -m lead_automation.cli demo --db artifacts/demo_crm.db
+```
+
+## Publishing to GitHub
+
+This workspace is already initialised as a git repository with meaningful commits. To publish it, create an empty public GitHub repository, then run:
+
+```bash
+git remote add origin <your-repository-url>
+git push -u origin main
+```
+
+Do not commit a real `.env` file or API keys.
+
 ## Optional real LLM provider
 
 Copy `.env.example` to `.env` or export variables in your shell:
