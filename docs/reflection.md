@@ -1,0 +1,9 @@
+# Reflection — half page
+
+This project demonstrates the full operating shape of an agentic lead workflow rather than relying on a single prompt. The most important design choice was separating evidence extraction from scoring. That makes the system easier to audit and much more resistant to score manipulation: the model can extract facts, but code decides whether those facts meet the Hot/Warm/Cold rubric.
+
+The main limitation is that the committed evaluation uses a deterministic offline structured-extraction provider. This was necessary so the repository is reproducible without secrets, but it means the reported metrics validate the workflow, schemas, routing and fallback behaviour more than they validate a hosted LLM’s language understanding. The OpenAI-compatible provider is implemented, and the same harness can be rerun with a real key. A real evaluation should compare at least two hosted models or two prompt versions using production-like traffic.
+
+Cost and latency are favourable in the offline harness because there are no network calls. With a hosted LLM, latency will likely be dominated by model response time; caching, small models, and limiting extraction to one schema-validated call per lead should control cost. SQLite is enough for the assignment, but a production system should use Supabase/Postgres, stronger queueing, observability traces and delivery webhooks.
+
+The next improvements I would make are: real website/Instagram ingestion, calendar scheduling rather than a placeholder booking link, a richer dashboard, Langfuse/LangSmith tracing, multilingual evaluation beyond simple Hinglish examples, and a human feedback loop where accepted/rejected handovers and won/lost outcomes recalibrate the rubric. I would also add a policy test suite for privacy, retention and opt-out compliance before production use.
