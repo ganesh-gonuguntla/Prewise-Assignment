@@ -51,7 +51,7 @@ def compose_followup(action: RouteAction, lead: LeadInput, q: Qualification) -> 
         subject = "Consultation booking"
         body = (
             f"Hi {name}, thanks for reaching out about {need}. "
-            f"You can book a consultation here: {BOOKING_LINK}. "
+            f"You can book a Teams or Google Meet consultation here: {BOOKING_LINK}. "
             "If the link does not work for you, reply with two suitable times and we will help coordinate."
         )
         return template_key, subject, body

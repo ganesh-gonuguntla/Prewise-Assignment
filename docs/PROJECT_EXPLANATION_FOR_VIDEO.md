@@ -94,7 +94,7 @@ Point to the first result, `demo-hot-001`. If using the API, open `/leads` and t
 
 ### What to say
 
-“This first example is a Hot website lead. Riya says she is the founder, needs AI lead automation, has an INR 8 lakh budget and wants to go live within two weeks. The extraction layer captures the service need, budget, urgent timeline, decision authority, company, location and contact details. Because all strong buying signals are present, the deterministic rubric marks the lead Hot with high confidence. The action layer sends the approved consultation-booking template and records the message in the CRM. Notice that the template does not invent price, availability or commitments.”
+“This first example is a Hot website lead. Riya says she is the founder, needs AI lead automation, has an INR 8 lakh budget and wants to go live within two weeks. The extraction layer captures the service need, budget, urgent timeline, decision authority, company, location and contact details. Because all strong buying signals are present, the deterministic rubric marks the lead Hot with high confidence. The action layer sends the approved Teams/Google Meet consultation-booking template and records the message in the CRM. Notice that the template does not invent price, availability or commitments.”
 
 ### Point out in output
 

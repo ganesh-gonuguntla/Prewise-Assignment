@@ -3,7 +3,7 @@
 Templates are intentionally constrained. The workflow may fill only lead name, need summary, booking link and clarifying questions. It must not invent prices, discounts, availability, deadlines or commitments.
 
 ## Hot — consultation booking
-Hi {name}, thanks for reaching out about {need_summary}. You can book a consultation here: {booking_link}. If the link does not work for you, reply with two suitable times and we will help coordinate.
+Hi {name}, thanks for reaching out about {need_summary}. You can book a Teams or Google Meet consultation here: {booking_link}. If the link does not work for you, reply with two suitable times and we will help coordinate.
 
 ## Warm — clarification
 Hi {name}, thanks for your enquiry about {need_summary}. To point you to the right person, could you share: {questions}
